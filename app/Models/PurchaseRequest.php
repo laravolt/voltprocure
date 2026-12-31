@@ -65,7 +65,7 @@ final class PurchaseRequest extends Model
     }
 
     /**
-     * @return HasOne<PurchaseOrder, $this>
+     * @return HasOne<PurchaseOrder, $this, PurchaseOrder|null>
      */
     public function purchaseOrder(): HasOne
     {
