@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5a4679622cb84eb4b5ab20f16dcfc25d",
+    "content-hash": "539b5ad5e2c4a9bb18b7916535b73e72",
     "packages": [
         {
             "name": "akaunting/laravel-setting",
@@ -2617,16 +2617,16 @@
         },
         {
             "name": "laravolt/avatar",
-            "version": "8.0.2",
+            "version": "8.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravolt/avatar.git",
-                "reference": "321bd18587224e50bed9d9964dfb1e0c47663ccf"
+                "reference": "9421aa6dde60f68d3bafcddb6828c4ae19eaad31"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravolt/avatar/zipball/321bd18587224e50bed9d9964dfb1e0c47663ccf",
-                "reference": "321bd18587224e50bed9d9964dfb1e0c47663ccf",
+                "url": "https://api.github.com/repos/laravolt/avatar/zipball/9421aa6dde60f68d3bafcddb6828c4ae19eaad31",
+                "reference": "9421aa6dde60f68d3bafcddb6828c4ae19eaad31",
                 "shasum": ""
             },
             "require": {
@@ -2687,7 +2687,7 @@
             ],
             "support": {
                 "issues": "https://github.com/laravolt/avatar/issues",
-                "source": "https://github.com/laravolt/avatar/tree/8.0.2"
+                "source": "https://github.com/laravolt/avatar/tree/8.0.3"
             },
             "funding": [
                 {
@@ -2703,20 +2703,20 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-07T03:59:39+00:00"
+            "time": "2027-01-01T03:34:41+00:00"
         },
         {
             "name": "laravolt/laravolt",
-            "version": "v8.4.3",
+            "version": "v8.4.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravolt/laravolt.git",
-                "reference": "54f55c06d93743e75235843858f7c8c750b7569e"
+                "reference": "60b7beaa4aaa9acf748d5c3b524253ade0ddd471"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravolt/laravolt/zipball/54f55c06d93743e75235843858f7c8c750b7569e",
-                "reference": "54f55c06d93743e75235843858f7c8c750b7569e",
+                "url": "https://api.github.com/repos/laravolt/laravolt/zipball/60b7beaa4aaa9acf748d5c3b524253ade0ddd471",
+                "reference": "60b7beaa4aaa9acf748d5c3b524253ade0ddd471",
                 "shasum": ""
             },
             "require": {
@@ -2742,13 +2742,16 @@
                 "laravolt/avatar": "^8.0.1",
                 "lavary/laravel-menu": "^1.8.4",
                 "livewire/blaze": "^1.0",
-                "livewire/livewire": "^4.4",
+                "livewire/livewire": "^4.4.14",
                 "myclabs/deep-copy": "^1.13",
                 "php": "^8.3",
                 "spatie/laravel-backup": "^10.3",
-                "spatie/laravel-medialibrary": "^11.23",
+                "spatie/laravel-medialibrary": "^11.23.15",
                 "spatie/once": "^3.1.1",
                 "symfony/html-sanitizer": "^7.4.23|^8.1.11"
+            },
+            "conflict": {
+                "symfony/http-foundation": "<7.4.27|>=8.0.0,<8.1.15|>=8.2.0,<8.2.2"
             },
             "require-dev": {
                 "larastan/larastan": "^3.13",
@@ -2836,9 +2839,9 @@
             ],
             "support": {
                 "issues": "https://github.com/laravolt/laravolt/issues",
-                "source": "https://github.com/laravolt/laravolt/tree/v8.4.3"
+                "source": "https://github.com/laravolt/laravolt/tree/v8.4.8"
             },
-            "time": "2026-12-31T12:46:04+00:00"
+            "time": "2027-01-01T23:24:47+00:00"
         },
         {
             "name": "lavary/laravel-menu",
